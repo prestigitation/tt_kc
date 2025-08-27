@@ -1,0 +1,7 @@
+body {
+  margin: 0 !important;
+  display: flex;
+  height:100%;
+  place-items: center;
+}
+
